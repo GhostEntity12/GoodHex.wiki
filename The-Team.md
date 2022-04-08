@@ -1,6 +1,8 @@
 **Oliver Bedier**
+
 Roles
 * 
+
 Responsibilities 
 * 
 
