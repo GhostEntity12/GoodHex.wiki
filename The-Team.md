@@ -4,7 +4,7 @@ Roles
 
 * Producer
 
-*Designer
+* Designer
 
 Responsibilities 
 
@@ -60,7 +60,7 @@ Responsibilities
 
 * Coding
 
-* 
+* Gameplay Design
 
 Aaron P
 
@@ -73,6 +73,16 @@ Responsibilities
 * Coordination of the Coding team 
 
 * 
+
+Mitchell W
+
+Roles
+
+* Designer
+
+Responsibilities 
+
+* Gameplay Structure Design 
 
 Maziz YR
 
