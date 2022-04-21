@@ -22,9 +22,15 @@ Roles
 
 * Concept Artist
 
+* Animator 
+
 Responsibilities 
 
 * Asset Creation 
+
+* Concept visualisation
+
+* Animation 
 
 Jordan C
 
@@ -37,6 +43,10 @@ Roles
 Responsibilities 
 
 * Asset Creation
+
+* Rigging 
+
+* Concept Visualisation
 
 Matt K	
 
