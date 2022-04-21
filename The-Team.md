@@ -2,68 +2,88 @@
 
 Roles
 
-* test
+* Producer
+
+*Designer
 
 Responsibilities 
 
-* test
+* Organisation
+
+* Quality Control 
+
+* Production Oversight 
 
 Cherish B
 
 Roles
 
-* test
+* Artist 
+
+* Concept Artist
 
 Responsibilities 
 
-* test
+* Asset Creation 
 
 Jordan C
 
 Roles
 
-* test
+* Artist
+
+* Concept Artist  
 
 Responsibilities 
 
-* test
+* Asset Creation
 
 Matt K	
 
 Roles
 
-* test
+* Coder
 
 Responsibilities 
 
-* test
+* Gameplay coding
+
+* Task Creation  
 
 James L
 
 Roles
 
-* test
+* Gameplay Technical Designer
 
 Responsibilities 
 
-* test
+* Coding
+
+* 
 
 Aaron P
 
 Roles
 
-* test
+* Technical Manager 
 
 Responsibilities 
 
-* test
+* Coordination of the Coding team 
+
+* 
 
 Maziz YR
 
 Roles
 
-* test
+* Coder
+
+* Designer
 
 Responsibilities 
 
-* test
+* Task Ideation
+
+* Game Coding 
