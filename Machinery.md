@@ -14,7 +14,7 @@ The rats will have stats which change some of their behaviours:
 
 
 ## Special Rats
-Special rats are unique hero rats which have special abilities that change how the game is played
+Special rats are unique hero rats which have special abilities that change how the game is played. Special Rats cannot have their stats increased.
 
 | Special Rat | Effect |
 |-------------|--------|
@@ -47,6 +47,14 @@ The player also receives Cheese based on how well they did in the level.
 
 ## Cheese
 Cheese is used to upgrade a rat's stats. The cost to upgrade a stat increases with how high the stat is.
+
+# Random Events
+Random events can occur throughout the level to halter player progression until the player removes them. This could be events such as a fire that needs to be put out, a stray cat appears that swipes at rats and needs to be shooed away.
+
+# Hazards
+Hazards are reoccurring threats that can kill rats. A hazard zone will be displayed for a number of seconds before the hazard takes effect. If a rat is in this area when it takes effect, the rat will die.
+
+These might include a spitting fireplace or carnivorous plants.
 
 # Controls
 | Action | Button/Input |
