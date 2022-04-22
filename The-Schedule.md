@@ -1,20 +1,27 @@
 Tasks
 
+*
+
+*
+
+*
+
+
 Milestones
 
-* Assignment 1 Due Date
+* Pitch Document - 27th March 
 
-* Assignment 2 Due Date
+* Design Documentation Assignment - 24th April 
 
-* Assignment 3 Due Date 
+* Game Alpha Submission - 5th June  
 
-* Open Day
+* Open Day - 31st July 
 
-* Beginning of Semester 2 
+* Beginning of Semester 2 - 1st August 
 
-* PAX
+* PAX - 7th October 
 
-* Final Submission 
+* Final Submission - ???
 
 Deliverables
 
