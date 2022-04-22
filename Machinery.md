@@ -32,11 +32,21 @@ Tasks are split into two categories, required tasks and optional tasks. Required
 ## Task Bar
 The task bar is a measure of how much progress has been made in the level. To beat the level, the player must fill the task bar before the [timer](#Timer) runs out.
 
+## Task Events
+While tasks are being completed, there can/will be moments where progress of said task halts and requires player involvement through the completion of a minigame to continue the progress of the task.
+
+For example, Rats will need to stir a cauldron (Required Task) but while the task is progressing the fire under the cauldron goes out. The player must select the cauldron task and rapidly press a button to reignite the fire (Task Event). Once the fire is reignited the task can continue progressing to its completion.
+
 # Timer
-Each level has a timer after which the level will end (represented by the end of the day. 
+Each level has a timer after which the level will end (represented by the end of the day). 
 
 # End of day
 At the end of each day, the player can select between receiving a number of rats (scaled to provide the 'minimum' number of rats required to complete the next level) and a [special rat](#Special Rats). 
+
+The player also receives Cheese based on how well they did in the level.
+
+## Cheese
+Cheese is used to upgrade a rat's stats. The cost to upgrade a stat increases with how high the stat is.
 
 # Controls
 | Action | Button/Input |
