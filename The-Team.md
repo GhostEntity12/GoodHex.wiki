@@ -1,4 +1,3 @@
-# Team
 | Team Member | Roles | Responsibilities|
 --------------|-------|-----------------|
 |Oliver Bedier | Producer, Designer | Organisation, Quality Control, Production Oversight |
