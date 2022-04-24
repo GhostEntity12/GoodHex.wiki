@@ -21,8 +21,6 @@ Milestones
 
 * PAX - 7th October 
 
-* Final Submission - ???
-
 Deliverables
 
 * Pitch Document
@@ -46,7 +44,6 @@ Dependencies
 
 * Music 
 
-* 
 
 Organisational Tools
 
