@@ -1,10 +1,10 @@
 Tasks
 
-*
+* Task Allocation System
 
-*
+* Progression System 
 
-*
+* Number of tasks 
 
 
 Milestones
@@ -37,9 +37,6 @@ Deliverables
 
 * Number of Major and Minor Tasks
 
-* Level System
-
-* idk
 
 Dependencies
 
@@ -51,4 +48,9 @@ Dependencies
 
 * 
 
-Gantt Chart/Timeline
+Organisational Tools
+
+
+![Asset Spreadsheet](https://user-images.githubusercontent.com/48343327/164957385-70a0fbbd-1b62-4415-ac56-e0fd9bcb945f.png)
+
+
