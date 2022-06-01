@@ -1,15 +1,15 @@
-Narrative Synopsis
+# Narrative Synopsis
 
-Backstory
+## Backstory
 
-Characters 
+## Characters 
 
-Setting
+## Setting
 
-Draft Levels 
+# Draft Levels 
 
-Paper Designs
+## Paper Designs
 
-Concept Art
+# Concept Art
 
-Visual Reference 
+## Visual Reference 
