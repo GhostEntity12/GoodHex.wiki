@@ -8,3 +8,4 @@
 |Aaron P | Technical Manager | Coordination of the Coding team |
 |Mitchell W | Designer | Gameplay Structure Design |
 |Maziz YR | Coder, Designer | Task Ideation, Game Coding |
+|Joordan M | Composer | Music and Sting Creation |
