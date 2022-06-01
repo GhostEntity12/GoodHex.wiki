@@ -29,11 +29,13 @@ Deliverables
 
 * Alpha
 
-* Beta 
+* Level 1
+
+* Level 2
+
+* Level 3 
 
 * Finished Product
-
-* Number of Major and Minor Tasks
 
 
 Dependencies
