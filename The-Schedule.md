@@ -1,13 +1,12 @@
-Tasks
+### Tasks
 
-* Task Allocation System
-
-* Progression System 
-
-* Number of tasks 
+Tasks are kept track of via the Trello board, and also through discord 
+Tasks for a given week are created on a Sunday by the Producer and Technical manager, and discussed with the team and assigned on Mondays in the bunker. 
+![image](https://user-images.githubusercontent.com/48343327/171602550-ba6ca572-6b7f-43d9-9204-3bbd35597998.png)
 
 
-Milestones
+
+### Milestones
 
 * Pitch Document - 27th March 
 
@@ -21,7 +20,7 @@ Milestones
 
 * PAX - 7th October 
 
-Deliverables
+### Deliverables
 
 * Pitch Document
 
@@ -38,7 +37,7 @@ Deliverables
 * Finished Product
 
 
-Dependencies
+### Dependencies
 
 * Systems 
 
@@ -47,7 +46,7 @@ Dependencies
 * Music 
 
 
-Organisational Tools
+### Organisational Tools
 
 Asset creation Spreadsheet
 ![Asset Spreadsheet](https://user-images.githubusercontent.com/48343327/164957385-70a0fbbd-1b62-4415-ac56-e0fd9bcb945f.png)
@@ -57,4 +56,6 @@ GANTT Chart
 
 Trello Board
 ![Trello](https://user-images.githubusercontent.com/48343327/164966029-cee75e2e-6fb9-4781-bee6-60ed0138d1e0.png)
+https://trello.com/b/vwomxkKT/good-hex-is-hard-to-find
+
 
