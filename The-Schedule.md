@@ -1,6 +1,7 @@
 ### Tasks
 
 Tasks are kept track of via the Trello board, and also through discord 
+
 Tasks for a given week are created on a Sunday by the Producer and Technical manager, and discussed with the team and assigned on Mondays in the bunker. 
 ![image](https://user-images.githubusercontent.com/48343327/171602550-ba6ca572-6b7f-43d9-9204-3bbd35597998.png)
 
