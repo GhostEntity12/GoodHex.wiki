@@ -4,8 +4,10 @@ The witch has died! As the rats, your only source of cheese is gone, and you nee
 ## Characters 
 
 ### Rats
-The rats are the main characters of the game that you'll be interacting with. They run around and do all the tasks
+The rats are the main characters of the game that you'll be interacting with. They run around and do all the tasks, and we plan to introduced them having thought bubbles to increase their personality and provide more natural direction for the payer 
+
 ### Witch
+The witch is a secondary character in the game not currently directly implemented. One idea for her is to appear in the game as an enchanted portrait, reacting to the progress the play is making while playing.  
 
 ### Cat
 The cat serves in opposition to the rats, amplifying the tension by adding a way for your rats to die or get trapped. While not currently in the game, our plan is to have a lot of fun with music and visuals whenever the cat shows up 
